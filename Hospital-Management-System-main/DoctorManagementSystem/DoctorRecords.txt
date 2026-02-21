@@ -1,0 +1,10 @@
+1|Abdullah|20|M|923092264800|abdullah@gmail.com|MBBS|Surgeon|2|ACTIVE
+2|Ayesha|28|F|923112345678|ayesha.khan@gmail.com|MBBS|Gynecologist|5|ACTIVE
+3|Ali|35|M|923331112233|ali.hassan@gmail.com|FCPS|Cardiologist|10|ACTIVE
+4|Fatima|30|F|923009876543|fatima.noor@gmail.com|MBBS|Dermatologist|6|INACTIVE
+5|Usman|42|M|923451234567|usman.ahmed@gmail.com|MS|Orthopedic|15|ACTIVE
+6|Hira|26|F|923221234567|hira.sheikh@gmail.com|MBBS|Pediatrician|3|ACTIVE
+7|Bilal|50|M|923001112222|bilal.maqsood@gmail.com|FCPS|Neurologist|22|ACTIVE
+8|Sara|33|F|923111223344|sara.ali@gmail.com|MBBS|ENT Specialist|7|INACTIVE
+9|Zain|29|M|923332221111|zain.kamal@gmail.com|MBBS|General Physician|4|ACTIVE
+10|Noor|40|F|923009998877|noor.fatima@gmail.com|MD|Anesthesiologist|12|ACTIVE
